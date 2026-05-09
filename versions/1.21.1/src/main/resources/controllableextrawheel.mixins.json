@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.leclowndu93150.controllableextrawheel.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": [
+    "InputHandlerMixin",
+    "RadialMenuAccessor",
+    "RadialMenuConfigureScreenAccessor",
+    "RadialMenuMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

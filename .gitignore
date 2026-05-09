@@ -1,21 +1,42 @@
 # MacOS DS_Store files
 .DS_Store
 
-# Gradle cache folder
-.gradle
-
-# Gradle build folder
-build
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
 
 # IntelliJ
 out/
-.idea
+.idea/
 *.iml
-# mpeltonen/sbt-idea plugin
 .idea_modules/
 
-# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
-hs_err_pid*
+# Eclipse
+.settings/
+.classpath
+.project
+bin/
 
-# Common working directory
-run
+# VS Code
+.vscode/
+
+# JVM crash logs
+hs_err_pid*
+replay_pid*
+
+# Run directories
+run/
+run-*/
+runs/
+
+# Prism caches
+.prism/
+
+# Generated sources / resources
+**/src/generated/
+**/src/main/generated/
+
+# Local env files
+*.local
+.env
